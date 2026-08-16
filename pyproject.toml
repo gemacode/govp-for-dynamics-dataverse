@@ -1,0 +1,40 @@
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "govp-crm-dataverse"
+version = "0.1.1"
+description = "Read-only Dataverse evidence adapter with GOVP-1 proofs"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = [
+  "cryptography==50.0.0",
+  "govp==0.1.13",
+  "httpx==0.28.1",
+  "msal==1.37.0",
+  "pydantic==2.13.4",
+  "PyYAML==6.0.2",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest==8.4.1",
+  "pytest-cov==6.2.1",
+  "respx==0.22.0",
+]
+
+[project.scripts]
+govp-crm = "govp_crm_dataverse.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/govp_crm_dataverse"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"conformance/vectors/vectors.json" = "govp_crm_dataverse/_resources/vectors.json"
+"schemas/evidence-event-v1.json" = "govp_crm_dataverse/_resources/evidence-event-v1.json"
+
+[tool.pytest.ini_options]
+addopts = "-ra --strict-markers"
+testpaths = ["tests"]

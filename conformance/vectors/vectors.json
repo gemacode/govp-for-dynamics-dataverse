@@ -1,0 +1,434 @@
+{
+  "format": "GOVP-CRM-CONFORMANCE-1",
+  "vectors": [
+    {
+      "event": {
+        "changed": [],
+        "epoch": 1,
+        "gap": null,
+        "kind": "observation",
+        "observed_at": "2026-08-15T10:01:00Z",
+        "previous": null,
+        "schema": "govp-crm/evidence-event/1",
+        "sequence": 1,
+        "source": {
+          "api_version": "v9.2",
+          "environment_id": "00000000-0000-0000-0000-000000000001",
+          "mode": "snapshot",
+          "platform": "dataverse",
+          "poll_interval_seconds": 300,
+          "table": "opportunity"
+        },
+        "state": {
+          "amount": "100.00",
+          "stage": "open"
+        },
+        "subject": "dataverse:00000000-0000-0000-0000-000000000001:opportunity:00000000-0000-0000-0000-000000000002",
+        "time_source": "self_asserted"
+      },
+      "event_digest": "sha256:9ff1b1bccaa20c84d0ea15f230f682d407c3a22bf95974a5f063ab1ef2b1307e",
+      "govp_id": "GOVP-DATA-cf1eb4073b01",
+      "name": "first-observation",
+      "proof": "Version: GOVP-1\nCanonical: https://conformance.example/.well-known/govp/records/GOVP-DATA-cf1eb4073b01.govp\nPublisher: GOVP CRM Conformance\nAsset-Type: dataset\nAsset-ID: crm-event-9ff1b1bccaa20c84d0ea15f2\nAsset-SHA256: 9ff1b1bccaa20c84d0ea15f230f682d407c3a22bf95974a5f063ab1ef2b1307e\nProfile: org.govp.crm\nGOVP-ID: GOVP-DATA-cf1eb4073b01\nEvidence: https://conformance.example/.well-known/govp/events/crm-event-9ff1b1bccaa20c84d0ea15f2.json\nPublic-Key: A6EHv/POEL4dcN0Y50vAmWfk1jCbpQ1fHdyGZBJVMbg=\nSignature: e3igO/ru66HwjHtuzhbAWnnWpch74A2IW8wrJQ7ZChSXEiUldHpxOPFggjlXQ6c0vLuyJtnf8B5SU/DxRVMDBA==\n"
+    },
+    {
+      "event": {
+        "changed": [
+          "name_sha256"
+        ],
+        "epoch": 1,
+        "gap": null,
+        "kind": "transition",
+        "observed_at": "2026-08-15T10:02:00Z",
+        "previous": {
+          "event_digest": "sha256:9ff1b1bccaa20c84d0ea15f230f682d407c3a22bf95974a5f063ab1ef2b1307e",
+          "govp_id": "GOVP-DATA-cf1eb4073b01"
+        },
+        "schema": "govp-crm/evidence-event/1",
+        "sequence": 2,
+        "source": {
+          "api_version": "v9.2",
+          "environment_id": "00000000-0000-0000-0000-000000000001",
+          "mode": "snapshot",
+          "platform": "dataverse",
+          "poll_interval_seconds": 300,
+          "table": "opportunity"
+        },
+        "state": {
+          "amount": "100.00",
+          "name_sha256": "sha256:70b8337e4ab551e50b43b29f5af0e12f52e5048cc630b1c8dbe93367f7e32110",
+          "stage": "open"
+        },
+        "subject": "dataverse:00000000-0000-0000-0000-000000000001:opportunity:00000000-0000-0000-0000-000000000002",
+        "time_source": "self_asserted"
+      },
+      "event_digest": "sha256:6fb9f4570c739153763a31f2a451a6a88c921c157fd8ae8a1457c9d454502f6c",
+      "govp_id": "GOVP-DATA-51a7e529d3f2",
+      "name": "unicode-hashed-name",
+      "proof": "Version: GOVP-1\nCanonical: https://conformance.example/.well-known/govp/records/GOVP-DATA-51a7e529d3f2.govp\nPublisher: GOVP CRM Conformance\nAsset-Type: dataset\nAsset-ID: crm-event-6fb9f4570c739153763a31f2\nAsset-SHA256: 6fb9f4570c739153763a31f2a451a6a88c921c157fd8ae8a1457c9d454502f6c\nProfile: org.govp.crm\nGOVP-ID: GOVP-DATA-51a7e529d3f2\nEvidence: https://conformance.example/.well-known/govp/events/crm-event-6fb9f4570c739153763a31f2.json\nPublic-Key: A6EHv/POEL4dcN0Y50vAmWfk1jCbpQ1fHdyGZBJVMbg=\nSignature: AE4sfPSkEbDMabl6O3Gc3cZHHxbWP1l8NT1wUFCgp4yUfsvf7PD7oQCb3MrJuPbIrnHZmth7rWnpMvd/N863DQ==\n"
+    },
+    {
+      "event": {
+        "changed": [
+          "name_sha256",
+          "stage"
+        ],
+        "epoch": 1,
+        "gap": null,
+        "kind": "transition",
+        "observed_at": "2026-08-15T10:03:00Z",
+        "previous": {
+          "event_digest": "sha256:6fb9f4570c739153763a31f2a451a6a88c921c157fd8ae8a1457c9d454502f6c",
+          "govp_id": "GOVP-DATA-51a7e529d3f2"
+        },
+        "schema": "govp-crm/evidence-event/1",
+        "sequence": 3,
+        "source": {
+          "api_version": "v9.2",
+          "environment_id": "00000000-0000-0000-0000-000000000001",
+          "mode": "snapshot",
+          "platform": "dataverse",
+          "poll_interval_seconds": 300,
+          "table": "opportunity"
+        },
+        "state": {
+          "amount": "100.00",
+          "stage": "proposal"
+        },
+        "subject": "dataverse:00000000-0000-0000-0000-000000000001:opportunity:00000000-0000-0000-0000-000000000002",
+        "time_source": "self_asserted"
+      },
+      "event_digest": "sha256:45c33f39f8f69a517b07c617fab51e6a5a2899f90dbd4cd83d043723c5575678",
+      "govp_id": "GOVP-DATA-72a09e98ecf2",
+      "name": "stage-change",
+      "proof": "Version: GOVP-1\nCanonical: https://conformance.example/.well-known/govp/records/GOVP-DATA-72a09e98ecf2.govp\nPublisher: GOVP CRM Conformance\nAsset-Type: dataset\nAsset-ID: crm-event-45c33f39f8f69a517b07c617\nAsset-SHA256: 45c33f39f8f69a517b07c617fab51e6a5a2899f90dbd4cd83d043723c5575678\nProfile: org.govp.crm\nGOVP-ID: GOVP-DATA-72a09e98ecf2\nEvidence: https://conformance.example/.well-known/govp/events/crm-event-45c33f39f8f69a517b07c617.json\nPublic-Key: A6EHv/POEL4dcN0Y50vAmWfk1jCbpQ1fHdyGZBJVMbg=\nSignature: TxE9M3C1c18A44HFeazfPRBO3QgjaZf9uk3+Y3/50N/T2pP423XUriirVXLdaj7z5Vxu0ZG4CVvDn+kHzb8cAQ==\n"
+    },
+    {
+      "event": {
+        "changed": [
+          "amount"
+        ],
+        "epoch": 1,
+        "gap": null,
+        "kind": "transition",
+        "observed_at": "2026-08-15T10:04:00Z",
+        "previous": {
+          "event_digest": "sha256:45c33f39f8f69a517b07c617fab51e6a5a2899f90dbd4cd83d043723c5575678",
+          "govp_id": "GOVP-DATA-72a09e98ecf2"
+        },
+        "schema": "govp-crm/evidence-event/1",
+        "sequence": 4,
+        "source": {
+          "api_version": "v9.2",
+          "environment_id": "00000000-0000-0000-0000-000000000001",
+          "mode": "snapshot",
+          "platform": "dataverse",
+          "poll_interval_seconds": 300,
+          "table": "opportunity"
+        },
+        "state": {
+          "amount": "125.50",
+          "stage": "proposal"
+        },
+        "subject": "dataverse:00000000-0000-0000-0000-000000000001:opportunity:00000000-0000-0000-0000-000000000002",
+        "time_source": "self_asserted"
+      },
+      "event_digest": "sha256:be4cc21830ac700ab1fe3dbc83ec3a4480be823c64f37f8a5f75ab6f97a08a1b",
+      "govp_id": "GOVP-DATA-ae7195eb7776",
+      "name": "amount-change",
+      "proof": "Version: GOVP-1\nCanonical: https://conformance.example/.well-known/govp/records/GOVP-DATA-ae7195eb7776.govp\nPublisher: GOVP CRM Conformance\nAsset-Type: dataset\nAsset-ID: crm-event-be4cc21830ac700ab1fe3dbc\nAsset-SHA256: be4cc21830ac700ab1fe3dbc83ec3a4480be823c64f37f8a5f75ab6f97a08a1b\nProfile: org.govp.crm\nGOVP-ID: GOVP-DATA-ae7195eb7776\nEvidence: https://conformance.example/.well-known/govp/events/crm-event-be4cc21830ac700ab1fe3dbc.json\nPublic-Key: A6EHv/POEL4dcN0Y50vAmWfk1jCbpQ1fHdyGZBJVMbg=\nSignature: ViM6F6UiuCeYlzDQHh8IRIVhJ6RyAqPaJijLePkWQ/A9eC1wvqgiL9Y28Hcc/DrG3+vwGmt8cU8EbHsJ4K6ICw==\n"
+    },
+    {
+      "event": {
+        "changed": [
+          "close_date"
+        ],
+        "epoch": 1,
+        "gap": null,
+        "kind": "transition",
+        "observed_at": "2026-08-15T10:05:00Z",
+        "previous": {
+          "event_digest": "sha256:be4cc21830ac700ab1fe3dbc83ec3a4480be823c64f37f8a5f75ab6f97a08a1b",
+          "govp_id": "GOVP-DATA-ae7195eb7776"
+        },
+        "schema": "govp-crm/evidence-event/1",
+        "sequence": 5,
+        "source": {
+          "api_version": "v9.2",
+          "environment_id": "00000000-0000-0000-0000-000000000001",
+          "mode": "snapshot",
+          "platform": "dataverse",
+          "poll_interval_seconds": 300,
+          "table": "opportunity"
+        },
+        "state": {
+          "amount": "125.50",
+          "close_date": "2026-06-30T23:59:59Z",
+          "stage": "proposal"
+        },
+        "subject": "dataverse:00000000-0000-0000-0000-000000000001:opportunity:00000000-0000-0000-0000-000000000002",
+        "time_source": "self_asserted"
+      },
+      "event_digest": "sha256:ef5bd65fb08792f16cb44c1fb2739580389778a89e6e3ce413e7ef01a8670345",
+      "govp_id": "GOVP-DATA-4712aa409017",
+      "name": "close-date-backdating",
+      "proof": "Version: GOVP-1\nCanonical: https://conformance.example/.well-known/govp/records/GOVP-DATA-4712aa409017.govp\nPublisher: GOVP CRM Conformance\nAsset-Type: dataset\nAsset-ID: crm-event-ef5bd65fb08792f16cb44c1f\nAsset-SHA256: ef5bd65fb08792f16cb44c1fb2739580389778a89e6e3ce413e7ef01a8670345\nProfile: org.govp.crm\nGOVP-ID: GOVP-DATA-4712aa409017\nEvidence: https://conformance.example/.well-known/govp/events/crm-event-ef5bd65fb08792f16cb44c1f.json\nPublic-Key: A6EHv/POEL4dcN0Y50vAmWfk1jCbpQ1fHdyGZBJVMbg=\nSignature: zJPuNwRoAeh+0wV/Of2dRL3hmU7jyITpysgjW9DYaMnUKty+e8jfTygFIk8fotHa2mX1rVmJ+eFHODVnC2dGBw==\n"
+    },
+    {
+      "event": {
+        "changed": [
+          "stage"
+        ],
+        "epoch": 1,
+        "gap": null,
+        "kind": "transition",
+        "observed_at": "2026-08-15T10:06:00Z",
+        "previous": {
+          "event_digest": "sha256:ef5bd65fb08792f16cb44c1fb2739580389778a89e6e3ce413e7ef01a8670345",
+          "govp_id": "GOVP-DATA-4712aa409017"
+        },
+        "schema": "govp-crm/evidence-event/1",
+        "sequence": 6,
+        "source": {
+          "api_version": "v9.2",
+          "environment_id": "00000000-0000-0000-0000-000000000001",
+          "mode": "snapshot",
+          "platform": "dataverse",
+          "poll_interval_seconds": 300,
+          "table": "opportunity"
+        },
+        "state": {
+          "amount": "125.50",
+          "close_date": "2026-06-30T23:59:59Z",
+          "stage": "won"
+        },
+        "subject": "dataverse:00000000-0000-0000-0000-000000000001:opportunity:00000000-0000-0000-0000-000000000002",
+        "time_source": "self_asserted"
+      },
+      "event_digest": "sha256:e2b61b1f2de65c88e4738ec143cad7f86bee414043bcfd18e020c494937b75c8",
+      "govp_id": "GOVP-DATA-384c8902307f",
+      "name": "won",
+      "proof": "Version: GOVP-1\nCanonical: https://conformance.example/.well-known/govp/records/GOVP-DATA-384c8902307f.govp\nPublisher: GOVP CRM Conformance\nAsset-Type: dataset\nAsset-ID: crm-event-e2b61b1f2de65c88e4738ec1\nAsset-SHA256: e2b61b1f2de65c88e4738ec143cad7f86bee414043bcfd18e020c494937b75c8\nProfile: org.govp.crm\nGOVP-ID: GOVP-DATA-384c8902307f\nEvidence: https://conformance.example/.well-known/govp/events/crm-event-e2b61b1f2de65c88e4738ec1.json\nPublic-Key: A6EHv/POEL4dcN0Y50vAmWfk1jCbpQ1fHdyGZBJVMbg=\nSignature: iDHLVTqurOiSHfe2qAsjdfLaHpPN2MieO/zMmMEw5zoqGJbp5ouA/suzY7Stuj1hrH5pZJmGyatXqslje6R7DA==\n"
+    },
+    {
+      "event": {
+        "changed": [
+          "stage"
+        ],
+        "epoch": 1,
+        "gap": null,
+        "kind": "transition",
+        "observed_at": "2026-08-15T10:07:00Z",
+        "previous": {
+          "event_digest": "sha256:e2b61b1f2de65c88e4738ec143cad7f86bee414043bcfd18e020c494937b75c8",
+          "govp_id": "GOVP-DATA-384c8902307f"
+        },
+        "schema": "govp-crm/evidence-event/1",
+        "sequence": 7,
+        "source": {
+          "api_version": "v9.2",
+          "environment_id": "00000000-0000-0000-0000-000000000001",
+          "mode": "snapshot",
+          "platform": "dataverse",
+          "poll_interval_seconds": 300,
+          "table": "opportunity"
+        },
+        "state": {
+          "amount": "125.50",
+          "close_date": "2026-06-30T23:59:59Z",
+          "stage": "lost"
+        },
+        "subject": "dataverse:00000000-0000-0000-0000-000000000001:opportunity:00000000-0000-0000-0000-000000000002",
+        "time_source": "self_asserted"
+      },
+      "event_digest": "sha256:d5f26813f6234e8e25bd58a97457c739e07ea3563b8d9aefc9f6b6749d2190ef",
+      "govp_id": "GOVP-DATA-ff9daa5ca1f3",
+      "name": "lost",
+      "proof": "Version: GOVP-1\nCanonical: https://conformance.example/.well-known/govp/records/GOVP-DATA-ff9daa5ca1f3.govp\nPublisher: GOVP CRM Conformance\nAsset-Type: dataset\nAsset-ID: crm-event-d5f26813f6234e8e25bd58a9\nAsset-SHA256: d5f26813f6234e8e25bd58a97457c739e07ea3563b8d9aefc9f6b6749d2190ef\nProfile: org.govp.crm\nGOVP-ID: GOVP-DATA-ff9daa5ca1f3\nEvidence: https://conformance.example/.well-known/govp/events/crm-event-d5f26813f6234e8e25bd58a9.json\nPublic-Key: A6EHv/POEL4dcN0Y50vAmWfk1jCbpQ1fHdyGZBJVMbg=\nSignature: UqXYRMa3NSa0+A6qb7X8pCApdJlrEXmx+VyB+4jMN5bWQ2PcI2ae3K65yZUN86+KJ6YRIfw5T9Og1wVxnHlNDw==\n"
+    },
+    {
+      "event": {
+        "changed": [
+          "amount"
+        ],
+        "epoch": 1,
+        "gap": null,
+        "kind": "transition",
+        "observed_at": "2026-08-15T10:08:00Z",
+        "previous": {
+          "event_digest": "sha256:d5f26813f6234e8e25bd58a97457c739e07ea3563b8d9aefc9f6b6749d2190ef",
+          "govp_id": "GOVP-DATA-ff9daa5ca1f3"
+        },
+        "schema": "govp-crm/evidence-event/1",
+        "sequence": 8,
+        "source": {
+          "api_version": "v9.2",
+          "environment_id": "00000000-0000-0000-0000-000000000001",
+          "mode": "snapshot",
+          "platform": "dataverse",
+          "poll_interval_seconds": 300,
+          "table": "opportunity"
+        },
+        "state": {
+          "amount": null,
+          "close_date": "2026-06-30T23:59:59Z",
+          "stage": "lost"
+        },
+        "subject": "dataverse:00000000-0000-0000-0000-000000000001:opportunity:00000000-0000-0000-0000-000000000002",
+        "time_source": "self_asserted"
+      },
+      "event_digest": "sha256:e3eb4b4da22bb56276f15f4a09b228d42f064ddc8b1e1599be075f17a1a59b74",
+      "govp_id": "GOVP-DATA-a71ec6416442",
+      "name": "null-value",
+      "proof": "Version: GOVP-1\nCanonical: https://conformance.example/.well-known/govp/records/GOVP-DATA-a71ec6416442.govp\nPublisher: GOVP CRM Conformance\nAsset-Type: dataset\nAsset-ID: crm-event-e3eb4b4da22bb56276f15f4a\nAsset-SHA256: e3eb4b4da22bb56276f15f4a09b228d42f064ddc8b1e1599be075f17a1a59b74\nProfile: org.govp.crm\nGOVP-ID: GOVP-DATA-a71ec6416442\nEvidence: https://conformance.example/.well-known/govp/events/crm-event-e3eb4b4da22bb56276f15f4a.json\nPublic-Key: A6EHv/POEL4dcN0Y50vAmWfk1jCbpQ1fHdyGZBJVMbg=\nSignature: gzAclrszCWDNLZmdsq2puaWElFD/fQXXK1gbRxpnzslArHYaGYmSIN9E3D5cYsvO15pOle3UBYoZls1xtZt1BQ==\n"
+    },
+    {
+      "event": {
+        "changed": [
+          "close_date",
+          "deleted",
+          "reason",
+          "stage"
+        ],
+        "epoch": 1,
+        "gap": null,
+        "kind": "deletion",
+        "observed_at": "2026-08-15T10:09:00Z",
+        "previous": {
+          "event_digest": "sha256:e3eb4b4da22bb56276f15f4a09b228d42f064ddc8b1e1599be075f17a1a59b74",
+          "govp_id": "GOVP-DATA-a71ec6416442"
+        },
+        "schema": "govp-crm/evidence-event/1",
+        "sequence": 9,
+        "source": {
+          "api_version": "v9.2",
+          "environment_id": "00000000-0000-0000-0000-000000000001",
+          "mode": "snapshot",
+          "platform": "dataverse",
+          "poll_interval_seconds": 300,
+          "table": "opportunity"
+        },
+        "state": {
+          "deleted": true,
+          "reason": "deleted"
+        },
+        "subject": "dataverse:00000000-0000-0000-0000-000000000001:opportunity:00000000-0000-0000-0000-000000000002",
+        "time_source": "self_asserted"
+      },
+      "event_digest": "sha256:01d7e9957540c6db9d024675e34bc8916aa931876abe0f7833985c634f050bc2",
+      "govp_id": "GOVP-DATA-805221cca5bc",
+      "name": "deletion",
+      "proof": "Version: GOVP-1\nCanonical: https://conformance.example/.well-known/govp/records/GOVP-DATA-805221cca5bc.govp\nPublisher: GOVP CRM Conformance\nAsset-Type: dataset\nAsset-ID: crm-event-01d7e9957540c6db9d024675\nAsset-SHA256: 01d7e9957540c6db9d024675e34bc8916aa931876abe0f7833985c634f050bc2\nProfile: org.govp.crm\nGOVP-ID: GOVP-DATA-805221cca5bc\nEvidence: https://conformance.example/.well-known/govp/events/crm-event-01d7e9957540c6db9d024675.json\nPublic-Key: A6EHv/POEL4dcN0Y50vAmWfk1jCbpQ1fHdyGZBJVMbg=\nSignature: VVLf+HgX/JHN0hHDCcrpRkYd/7qAKckw3xwB7zvCcJH8Bcl7f68uuDbNbJRrbAlkikY2tlaQzPA0xuuvx4S9Bg==\n"
+    },
+    {
+      "event": {
+        "changed": [
+          "amount",
+          "deleted",
+          "reason",
+          "stage"
+        ],
+        "epoch": 1,
+        "gap": null,
+        "kind": "transition",
+        "observed_at": "2026-08-15T10:10:00Z",
+        "previous": {
+          "event_digest": "sha256:01d7e9957540c6db9d024675e34bc8916aa931876abe0f7833985c634f050bc2",
+          "govp_id": "GOVP-DATA-805221cca5bc"
+        },
+        "schema": "govp-crm/evidence-event/1",
+        "sequence": 10,
+        "source": {
+          "api_version": "v9.2",
+          "environment_id": "00000000-0000-0000-0000-000000000001",
+          "mode": "snapshot",
+          "platform": "dataverse",
+          "poll_interval_seconds": 300,
+          "table": "opportunity"
+        },
+        "state": {
+          "amount": "90.00",
+          "stage": "open"
+        },
+        "subject": "dataverse:00000000-0000-0000-0000-000000000001:opportunity:00000000-0000-0000-0000-000000000002",
+        "time_source": "self_asserted"
+      },
+      "event_digest": "sha256:b4f202faa9bc12fabaf6dc369c2237eba6dbdbbb9348aea701422e2457b40047",
+      "govp_id": "GOVP-DATA-eb86a67611ca",
+      "name": "recreated",
+      "proof": "Version: GOVP-1\nCanonical: https://conformance.example/.well-known/govp/records/GOVP-DATA-eb86a67611ca.govp\nPublisher: GOVP CRM Conformance\nAsset-Type: dataset\nAsset-ID: crm-event-b4f202faa9bc12fabaf6dc36\nAsset-SHA256: b4f202faa9bc12fabaf6dc369c2237eba6dbdbbb9348aea701422e2457b40047\nProfile: org.govp.crm\nGOVP-ID: GOVP-DATA-eb86a67611ca\nEvidence: https://conformance.example/.well-known/govp/events/crm-event-b4f202faa9bc12fabaf6dc36.json\nPublic-Key: A6EHv/POEL4dcN0Y50vAmWfk1jCbpQ1fHdyGZBJVMbg=\nSignature: ugA+E8f37WZIocVXMZgvqMnAeASc6zZRM3ijjkN18Cs//VY7VY2TERiH+xvwge9HIRd8SAp0W5nh1sfZgYNpBQ==\n"
+    },
+    {
+      "event": {
+        "changed": [
+          "owner"
+        ],
+        "epoch": 1,
+        "gap": null,
+        "kind": "transition",
+        "observed_at": "2026-08-15T10:11:00Z",
+        "previous": {
+          "event_digest": "sha256:b4f202faa9bc12fabaf6dc369c2237eba6dbdbbb9348aea701422e2457b40047",
+          "govp_id": "GOVP-DATA-eb86a67611ca"
+        },
+        "schema": "govp-crm/evidence-event/1",
+        "sequence": 11,
+        "source": {
+          "api_version": "v9.2",
+          "environment_id": "00000000-0000-0000-0000-000000000001",
+          "mode": "snapshot",
+          "platform": "dataverse",
+          "poll_interval_seconds": 300,
+          "table": "opportunity"
+        },
+        "state": {
+          "amount": "90.00",
+          "owner": "00000000-0000-0000-0000-000000000003",
+          "stage": "open"
+        },
+        "subject": "dataverse:00000000-0000-0000-0000-000000000001:opportunity:00000000-0000-0000-0000-000000000002",
+        "time_source": "self_asserted"
+      },
+      "event_digest": "sha256:2b7d248d623bf537c2f9086df71fab88bf2a017217126a8214f3c6a562b11b6d",
+      "govp_id": "GOVP-DATA-99f2efb84ca3",
+      "name": "owner-guid",
+      "proof": "Version: GOVP-1\nCanonical: https://conformance.example/.well-known/govp/records/GOVP-DATA-99f2efb84ca3.govp\nPublisher: GOVP CRM Conformance\nAsset-Type: dataset\nAsset-ID: crm-event-2b7d248d623bf537c2f9086d\nAsset-SHA256: 2b7d248d623bf537c2f9086df71fab88bf2a017217126a8214f3c6a562b11b6d\nProfile: org.govp.crm\nGOVP-ID: GOVP-DATA-99f2efb84ca3\nEvidence: https://conformance.example/.well-known/govp/events/crm-event-2b7d248d623bf537c2f9086d.json\nPublic-Key: A6EHv/POEL4dcN0Y50vAmWfk1jCbpQ1fHdyGZBJVMbg=\nSignature: ynchGkwH9QtlszHeK5JdXKXljLqVOZDGZejSswlehc1w3D5C0Mo4SwAbjsW30FCTF1s4cYNwAjqVaUyqhnhLAA==\n"
+    },
+    {
+      "event": {
+        "changed": [
+          "amount",
+          "owner"
+        ],
+        "epoch": 1,
+        "gap": null,
+        "kind": "transition",
+        "observed_at": "2026-08-15T10:12:00Z",
+        "previous": {
+          "event_digest": "sha256:2b7d248d623bf537c2f9086df71fab88bf2a017217126a8214f3c6a562b11b6d",
+          "govp_id": "GOVP-DATA-99f2efb84ca3"
+        },
+        "schema": "govp-crm/evidence-event/1",
+        "sequence": 12,
+        "source": {
+          "api_version": "v9.2",
+          "environment_id": "00000000-0000-0000-0000-000000000001",
+          "mode": "snapshot",
+          "platform": "dataverse",
+          "poll_interval_seconds": 300,
+          "table": "opportunity"
+        },
+        "state": {
+          "amount": "100.00",
+          "stage": "open"
+        },
+        "subject": "dataverse:00000000-0000-0000-0000-000000000001:opportunity:00000000-0000-0000-0000-000000000002",
+        "time_source": "self_asserted"
+      },
+      "event_digest": "sha256:09fb3d10cf884c907a1479bb92eec2f9cf994a24f934992b292dce7f8bc24808",
+      "govp_id": "GOVP-DATA-edd45a8901e0",
+      "name": "reverted-state",
+      "proof": "Version: GOVP-1\nCanonical: https://conformance.example/.well-known/govp/records/GOVP-DATA-edd45a8901e0.govp\nPublisher: GOVP CRM Conformance\nAsset-Type: dataset\nAsset-ID: crm-event-09fb3d10cf884c907a1479bb\nAsset-SHA256: 09fb3d10cf884c907a1479bb92eec2f9cf994a24f934992b292dce7f8bc24808\nProfile: org.govp.crm\nGOVP-ID: GOVP-DATA-edd45a8901e0\nEvidence: https://conformance.example/.well-known/govp/events/crm-event-09fb3d10cf884c907a1479bb.json\nPublic-Key: A6EHv/POEL4dcN0Y50vAmWfk1jCbpQ1fHdyGZBJVMbg=\nSignature: CH1hU/xPGG2rh/CgdznngY3bKKNhhwAZxTBBTaDfaqJuNsnc7bwpmpHTdOBsClGldMXjKUMQtsT2U5tT51GUDQ==\n"
+    }
+  ]
+}

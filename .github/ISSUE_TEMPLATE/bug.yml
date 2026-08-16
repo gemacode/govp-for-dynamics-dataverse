@@ -1,0 +1,11 @@
+name: Bug report
+description: Report a reproducible adapter issue using synthetic data
+body:
+  - type: input
+    id: version
+    attributes: { label: Adapter version }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: Reproduction steps }
+    validations: { required: true }

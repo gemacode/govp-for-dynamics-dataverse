@@ -1,0 +1,23 @@
+dataverse:
+  tenant_id: "00000000-0000-0000-0000-000000000000"
+  client_id: "00000000-0000-0000-0000-000000000000"
+  credential_env: "GOVP_CRM_CLIENT_SECRET"
+  org_url: "https://example.crm4.dynamics.com"
+  environment_id: "00000000-0000-0000-0000-000000000000"
+  api_version: "v9.2"
+  poll_interval_seconds: 300
+  tables:
+    - logical_name: "govp_opportunity"
+      entity_set: "govp_opportunities"
+      id_field: "govp_opportunityid"
+      fields:
+        - {source: "govp_name", target: "name", transform: "sha256"}
+        - {source: "govp_estimatedvalue", target: "amount", transform: "decimal"}
+        - {source: "govp_estimatedclosedate", target: "close_date", transform: "datetime"}
+        - {source: "govp_stage", target: "stage", transform: "plain"}
+        - {source: "_ownerid_value", target: "owner", transform: "guid"}
+publication:
+  canonical_base_url: "https://evidence.example/.well-known/govp"
+  publisher: "Example GOVP CRM Observer"
+database: "./govp-crm.db"
+local_key: "./dev-signing-key.pem"
